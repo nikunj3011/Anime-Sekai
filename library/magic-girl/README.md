@@ -1,13 +1,7 @@
 # Models from Magic Girl
 
 144 models for later use, taken from the film [Magic Girl](https://github.com/drgoldenpants/Magic-Girl) by drgoldenpants (commit `e71db78`, 29 December 2026). The film builds them by code; `tools/import-magic-girl.mjs` turned them into standard `.glb` files. The feather level uses six of them (cottage, windmill, cypress, stone pine and both plane trees); the others are not loaded and not part of the finished page.
-
-## May we use them?
-
-**Not settled. Check before the game is published.** The film's repository has no licence file, which means all rights stay with its author. The owner of this project says that the author called it open source in a post on X. Put the link to that post here, or better, ask the author to add a licence to the repository:
-
-- Link to the post: *missing*
-
+ 
 Credit in any case: "Models from Magic Girl by drgoldenpants". The author is also named inside every file.
 
 Left out on purpose: the girl and her black cat (they look like Kiki and Jiji from Studio Ghibli's film, and the cat came from someone else's model), the song, and all lettering. The film rebuilds two video clips by someone else; the sizes of the race car and the steam train were measured in them.
