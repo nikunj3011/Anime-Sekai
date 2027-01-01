@@ -1,13 +1,10 @@
-# Builds the meadow and puts it on GitHub Pages: https://nikunj3011.github.io/UE5-Artworks/
+# Builds the meadow and puts it on GitHub Pages: https://nikunj3011.github.io/Anime-Sekai/
 # Needs Settings > Pages > Source set to "GitHub Actions", once.
 name: Deploy meadow
 
 on:
   push:
     branches: [main]
-    paths:
-      - meadow/**
-      - .github/workflows/meadow.yml
   workflow_dispatch:
 
 permissions:
@@ -19,10 +16,6 @@ concurrency:
   group: pages
   cancel-in-progress: true
 
-defaults:
-  run:
-    working-directory: meadow
-
 jobs:
   deploy:
     environment:
@@ -30,24 +23,13 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      # Only the meadow, without the Unreal and Unity projects.
       - name: Checkout
         uses: actions/checkout@v4
-        with:
-          sparse-checkout: meadow
-      # The pictures and sounds are in Git LFS. Checking them out again fetches just these.
-      # Not "git lfs pull": it looks through every file of the repository and downloads them one by one.
-      - name: Get pictures and sounds
-        run: |
-          git lfs install --local
-          rm -rf public
-          git checkout -- public
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: meadow/package-lock.json
       - name: Install dependencies
         run: npm ci
       - name: Build
@@ -57,7 +39,7 @@ jobs:
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: meadow/dist
+          path: dist
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4

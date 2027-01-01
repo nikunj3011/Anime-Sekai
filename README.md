@@ -24,7 +24,7 @@ Open the address it prints, usually http://localhost:5174. Ctrl+C stops it.
 
 ## Put it online
 
-`.github/workflows/meadow.yml`, in the repository's main folder, builds the meadow and puts it on GitHub Pages at https://nikunj3011.github.io/UE5-Artworks/ whenever a push to `main` changes something in `meadow`. It can also be started by hand on GitHub under Actions > Deploy meadow > Run workflow. Once, before the first time: on GitHub, set Settings > Pages > Source to "GitHub Actions".
+`.github/workflows/meadow.yml` builds the meadow and puts it on GitHub Pages at https://nikunj3011.github.io/Anime-Sekai/ on every push to `main`. It can also be started by hand on GitHub under Actions > Deploy meadow > Run workflow. Once, before the first time: on GitHub, set Settings > Pages > Source to "GitHub Actions".
 
 Both the page and the repository are public. The licence of the Magic Girl models is not settled yet; see `library/magic-girl/README.md`.
 
