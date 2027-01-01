@@ -1,8 +1,24 @@
-# Anime Meadow in the browser
+# Anime Sekai
 
-[Anime Meadow](https://github.com/andrewtdiz/anime-meadow) by Andrew DiZenzo, running in a web page. The original needs Clay Engine, a native program. Here three.js draws it, with a small stand-in for the parts of Clay that the meadow uses.
+An anime-style world to explore in the browser, **built on top of [Anime Meadow](https://github.com/andrewtdiz/anime-meadow) by Andrew DiZenzo**. His painted meadow is the start of it. New levels, powers, creatures, weather and scenes have been added around it.
 
-It also makes new scenes. Each has its own path, clearing, hills, trees, rocks, flowers and mountains, made of the same parts as the original, in one of five moods: mixed wood, high summer, golden autumn, birch grove or pine hills.
+Play it: https://nikunj3011.github.io/Anime-Sekai/ · straight to [the giant cat](https://nikunj3011.github.io/Anime-Sekai/?level=sky) or [the black feathers](https://nikunj3011.github.io/Anime-Sekai/?level=feathers)
+
+## What is new here
+
+- **[The giant cat](#the-giant-cat)**, a level in the sky: fall past about 110 different houses toward a huge cat that lies in a painted sea and watches you, ride a glowing jellyfish, bounce on wild ones, fly like a superhero and dash on wings of light.
+- **[The black feathers](#the-black-feathers)**, a level with a katana, slimes, floating stones, rails to ride, flying, dashing and a black hole. Its tornado is built but switched off for now.
+- **[Endless scenes](#scenes)**: each has its own path, clearing, hills, trees, rocks, flowers and mountains, in one of five moods: mixed wood, high summer, golden autumn, birch grove or pine hills.
+- **[Day and night](#day-and-night)** and eight kinds of **[weather](#weather)**, from fog and snow to a thunderstorm and a tornado.
+- **[Life in the meadow](#who-and-what-is-there)**: a deer, a rabbit, two people who talk to you, a pond and a campfire.
+- **[Controls for phones and tablets](#on-a-phone-or-tablet)**, and a menu that pauses the game.
+- **[Your own models](#add-things)**, and a saved layout that [Unity or Unreal](#moving-to-unity-or-unreal) can use.
+
+## What comes from Anime Meadow
+
+The original meadow with its painted look, its grass, flowers, trees, rocks, sky and waterfalls, the gray arena and the reveal, and its textures and sounds. Press O, or open `?scene=0`, to see it as its author laid it out.
+
+The original needs Clay Engine, a native program. Here three.js draws it in a web page, with a small stand-in for the parts of Clay that it uses. [Differences from the original](#differences-from-the-original) lists what is not the same, and [Licence](#licence) says what may be done with it. The cottage, the windmill and some trees of the feather level come from the film [Magic Girl](https://github.com/drgoldenpants/Magic-Girl) by drgoldenpants; see `library/magic-girl/README.md`.
 
 ## Run it
 
